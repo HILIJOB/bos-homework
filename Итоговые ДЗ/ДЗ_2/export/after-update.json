@@ -1,0 +1,72 @@
+{
+  "unit_file": {
+    "User": "hw2svc",
+    "NoNewPrivileges": "yes",
+    "PrivateTmp": "yes",
+    "ProtectSystem": "strict",
+    "ReadWritePaths": "/var/lib/hw2"
+  },
+  "label": "after-update",
+  "time_ns": 1795519812863909729,
+  "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4",
+  "modes": {
+    "/etc/hw2/secret": "0o640",
+    "/var/lib/hw2/spool": "0o770",
+    "/usr/local/bin/hw2-operation": "0o750"
+  },
+  "properties": {
+    "User": "hw2svc",
+    "NoNewPrivileges": "yes",
+    "PrivateTmp": "yes",
+    "ProtectSystem": "strict",
+    "MainPID": "2112",
+    "ActiveState": "active"
+  },
+  "access": {
+    "hw2_reader": {
+      "secret": {
+        "rc": 0,
+        "stdout": "HW2_TEST_SECRET_ONLY",
+        "stderr": ""
+      },
+      "spool": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "tool": {
+        "rc": 0,
+        "stdout": "HW2_OPERATION_OK uid=1000",
+        "stderr": ""
+      }
+    },
+    "hw2_outsider": {
+      "secret": {
+        "rc": 1,
+        "stdout": "",
+        "stderr": "cat: /etc/hw2/secret: Permission denied"
+      },
+      "spool": {
+        "rc": 1,
+        "stdout": "",
+        "stderr": "touch: cannot touch '/var/lib/hw2/spool/probe-hw2_outsider': Permission denied"
+      },
+      "tool": {
+        "rc": 1,
+        "stdout": "",
+        "stderr": "runuser: failed to execute /usr/local/bin/hw2-operation: Permission denied"
+      }
+    }
+  },
+  "runtime": {
+    "uid": 1002,
+    "pid": 2112,
+    "nnp": "1",
+    "etc_write": false,
+    "private_marker": "/tmp/hw2-private-marker",
+    "time_ns": 1795519812456864330
+  },
+  "host_marker_visible": false,
+  "profile_file": "B",
+  "package": "curl-8.23.0-alt1.x86_64"
+}

@@ -1,0 +1,10 @@
+#%PAM-1.0
+auth required pam_userpass.so
+auth [success=1 default=ignore] pam_succeed_if.so user notingroup hw1-people
+auth substack hw1-auth
+auth [success=1 default=ignore] pam_succeed_if.so user ingroup hw1-people
+auth substack hw1-original-sshd-auth
+#%PAM-1.0
+account		include		common-login
+password	include		common-login
+session		include		common-login

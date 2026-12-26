@@ -1,0 +1,72 @@
+{
+  "boot_id": "54db94c5-27b0-45a9-98c2-140828b37be8",
+  "checks": [
+    {
+      "name": "policy B and shift persisted",
+      "ok": true,
+      "time_ns": 1795476181672919504,
+      "mono_ns": 18286856225
+    },
+    {
+      "name": "manual temporary lock persisted across reboot",
+      "ok": true,
+      "time_ns": 1795476181685082097,
+      "mono_ns": 18299019179,
+      "failed_records": 3
+    },
+    {
+      "name": "administrative refusal after reboot console",
+      "ok": true,
+      "time_ns": 1795476181966976266,
+      "mono_ns": 18580913146
+    },
+    {
+      "name": "temporary refusal after reboot console",
+      "ok": true,
+      "time_ns": 1795476184923451858,
+      "mono_ns": 21537388782
+    },
+    {
+      "name": "normal replacement work after reboot console",
+      "ok": true,
+      "time_ns": 1795476185307473298,
+      "mono_ns": 21921409407
+    },
+    {
+      "name": "administrative refusal after reboot ssh",
+      "ok": true,
+      "time_ns": 1795476185720408366,
+      "mono_ns": 22334345387
+    },
+    {
+      "name": "temporary refusal after reboot ssh",
+      "ok": true,
+      "time_ns": 1795476188578702621,
+      "mono_ns": 25192639062
+    },
+    {
+      "name": "normal replacement work after reboot ssh",
+      "ok": true,
+      "time_ns": 1795476189404363488,
+      "mono_ns": 26018299689
+    },
+    {
+      "name": "delegated recovery after reboot",
+      "ok": true,
+      "time_ns": 1795476190160578681,
+      "mono_ns": 26774514971
+    },
+    {
+      "name": "cannot administratively enable after reboot",
+      "ok": true,
+      "time_ns": 1795476190292393997,
+      "mono_ns": 26906330188
+    },
+    {
+      "name": "services auto started",
+      "ok": true,
+      "time_ns": 1795476190300580454,
+      "mono_ns": 26914517235
+    }
+  ]
+}

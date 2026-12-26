@@ -1,0 +1,52 @@
+{
+  "label": "B-restored",
+  "time_ns": 1798293749915738919,
+  "boot_id": "b530c654-d3cb-40c8-b11f-d1f9a0f8dce6",
+  "properties": {
+    "MainPID": "1634",
+    "ActiveState": "active",
+    "User": "hw2svc",
+    "NoNewPrivileges": "yes",
+    "PrivateTmp": "yes",
+    "ProtectSystem": "strict"
+  },
+  "modes": {
+    "/etc/hw2/secret": "0o640",
+    "/var/lib/hw2/spool": "0o770",
+    "/usr/local/bin/hw2-operation": "0o750"
+  },
+  "mounts": {
+    "/etc": "/      ro,nosuid,relatime rw",
+    "/var/lib/hw2": "/var/lib/hw2 rw,nosuid,relatime rw",
+    "/tmp": "/tmp   rw,nosuid,relatime rw,inode64\n/tmp   rw,nosuid,relatime rw,inode64"
+  },
+  "etc_readonly_in_service_namespace": true,
+  "data_rw_in_service_namespace": true,
+  "uid": 1002,
+  "nnp": "1",
+  "host_marker": false,
+  "service_marker": true,
+  "runtime_fresh_pid": true,
+  "access": {
+    "hw2_reader": {
+      "secret": 0,
+      "spool": 0,
+      "tool": 0
+    },
+    "hw2_outsider": {
+      "secret": 1,
+      "spool": 1,
+      "tool": 1
+    }
+  },
+  "old_runtime_signals": {
+    "secret access": false,
+    "spool access": false,
+    "tool access": false,
+    "service root UID": false,
+    "NoNewPrivs disabled": false,
+    "PrivateTmp disabled": false,
+    "ProtectSystem mount writable": false
+  },
+  "old_count": 0
+}

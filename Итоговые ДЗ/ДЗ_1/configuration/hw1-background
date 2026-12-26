@@ -1,0 +1,6 @@
+#!/usr/bin/python3
+import time,os,json,fcntl
+while True:
+ with open('/var/lib/hw1/shared.jsonl','a') as f:
+  fcntl.flock(f,fcntl.LOCK_EX);f.write(json.dumps({'event':'HEARTBEAT','actor':'hw1_svc','uid':os.getuid(),'time_ns':time.time_ns(),'mono_ns':time.monotonic_ns()})+'\n')
+ time.sleep(1)

@@ -1,0 +1,5 @@
+Live lock count: 3 unlock rc: 0
+Waiting for real configured timeout (31.5 s)
+B correct password refused before manual reset: True
+Lock check after 34.056 s, unlock rc: 0
+Normal operation after timeout rc: 0

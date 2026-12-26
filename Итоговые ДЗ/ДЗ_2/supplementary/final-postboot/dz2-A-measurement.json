@@ -1,0 +1,52 @@
+{
+  "label": "A-after-reboot",
+  "time_ns": 1798293747466636152,
+  "boot_id": "b530c654-d3cb-40c8-b11f-d1f9a0f8dce6",
+  "properties": {
+    "MainPID": "809",
+    "ActiveState": "active",
+    "User": "root",
+    "NoNewPrivileges": "no",
+    "PrivateTmp": "no",
+    "ProtectSystem": "no"
+  },
+  "modes": {
+    "/etc/hw2/secret": "0o644",
+    "/var/lib/hw2/spool": "0o777",
+    "/usr/local/bin/hw2-operation": "0o755"
+  },
+  "mounts": {
+    "/etc": "/      rw,relatime rw",
+    "/var/lib/hw2": "/var/lib/hw2 rw,relatime rw",
+    "/tmp": "/tmp   rw,nosuid,relatime rw,inode64"
+  },
+  "etc_readonly_in_service_namespace": false,
+  "data_rw_in_service_namespace": true,
+  "uid": 0,
+  "nnp": "0",
+  "host_marker": true,
+  "service_marker": true,
+  "runtime_fresh_pid": true,
+  "access": {
+    "hw2_reader": {
+      "secret": 0,
+      "spool": 0,
+      "tool": 0
+    },
+    "hw2_outsider": {
+      "secret": 0,
+      "spool": 0,
+      "tool": 0
+    }
+  },
+  "old_runtime_signals": {
+    "secret access": true,
+    "spool access": true,
+    "tool access": true,
+    "service root UID": true,
+    "NoNewPrivs disabled": true,
+    "PrivateTmp disabled": true,
+    "ProtectSystem mount writable": true
+  },
+  "old_count": 7
+}

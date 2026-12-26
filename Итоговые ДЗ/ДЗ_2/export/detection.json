@@ -1,0 +1,58 @@
+{
+  "actual_old_clues": 7,
+  "detected": 7,
+  "matrix": [
+    {
+      "clue": "/etc/hw2/secret",
+      "A": "0o644",
+      "B": "0o640",
+      "observed": "0o644",
+      "old_detected": true
+    },
+    {
+      "clue": "/var/lib/hw2/spool",
+      "A": "0o777",
+      "B": "0o770",
+      "observed": "0o777",
+      "old_detected": true
+    },
+    {
+      "clue": "/usr/local/bin/hw2-operation",
+      "A": "0o755",
+      "B": "0o750",
+      "observed": "0o755",
+      "old_detected": true
+    },
+    {
+      "clue": "User",
+      "A": "root",
+      "B": "hw2svc",
+      "observed": "root",
+      "old_detected": true
+    },
+    {
+      "clue": "NoNewPrivileges",
+      "A": "no",
+      "B": "yes",
+      "observed": "no",
+      "old_detected": true
+    },
+    {
+      "clue": "PrivateTmp",
+      "A": "no",
+      "B": "yes",
+      "observed": "no",
+      "old_detected": true
+    },
+    {
+      "clue": "ProtectSystem",
+      "A": "no",
+      "B": "strict",
+      "observed": "no",
+      "old_detected": true
+    }
+  ],
+  "historical_B_retained": true,
+  "control_B_retained": true,
+  "missing_event_query": "-- No entries --\n"
+}

@@ -1,0 +1,138 @@
+Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+Last login: Tue Nov 24 02:11:15 2026 from 127.0.0.1
+]0;hw1_head_a@alt-hw-galustyan: /home/hw1_head_a[?2004h[32m[hw1_head_a@alt-hw-galustyan ~]$ [0mWarning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+Last login: Tue Nov 24 02:11:16 2026 from 127.0.0.1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0mPassword: 
+Last login: Tue Nov 24 02:11:16 MSK 2026 on pts/4
+]0;hw1_op_old@alt-hw-galustyan: /home/hw1_op_old[?2004h[32m[hw1_op_old@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475794605981516, "mono_ns": 1473932075072, "event": "WORK", "actor": "hw1_op_old", "uid": 1002, "loginuid": "1002", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_old@alt-hw-galustyan: /home/hw1_op_old[?2004h[32m[hw1_op_old@alt-hw-galustyan ~]$ [0mPassword: 
+Login incorrect
+
+login: Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_move@127.0.0.1's password: 
+ssh: hw1_op_move@127.0.0.1: Permission denied (password).
+Password: 
+Login incorrect
+
+login: Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_move@127.0.0.1's password: 
+ssh: hw1_op_move@127.0.0.1: Permission denied (password).
+Password: 
+Login incorrect
+
+login: sudo -n /usr/local/libexec/hw1-control unlock hw1_op_move; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475807122470200, "mono_ns": 1486448563916, "event": "DENY", "actor": "hw1_head_a", "action": "unlock", "target": "hw1_op_move", "reason": "outside current shift"}
+
+__HW1_RC__1
+]0;hw1_head_a@alt-hw-galustyan: /home/hw1_head_a[?2004h[32m[hw1_head_a@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_move; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475807254943878, "mono_ns": 1486581037394, "event": "DENY", "actor": "hw1_head_b", "action": "unlock", "target": "hw1_op_move", "reason": "outside current shift"}
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_move; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475807417711617, "mono_ns": 1486743806265, "event": "UNLOCK", "actor": "hw1_head_b", "target": "hw1_op_move", "shift": "B", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_move; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475807583860943, "mono_ns": 1486909954428, "event": "DENY", "actor": "hw1_head_b", "action": "unlock", "target": "hw1_op_move", "reason": "administratively disabled"}
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_head_b; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475807743184609, "mono_ns": 1487069278184, "event": "DENY", "actor": "hw1_head_b", "action": "unlock", "target": "hw1_head_b", "reason": "target is not an operator"}
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /usr/bin/passwd hw1_op_new; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004lsudo: a password is required
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /bin/bash -c id; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004lsudo: a password is required
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0mWarning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_new@127.0.0.1's password: 
+Last login: Tue Nov 24 02:11:31 2026 from 127.0.0.1
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475808788500068, "mono_ns": 1488114593313, "event": "WORK", "actor": "hw1_op_new", "uid": 1003, "loginuid": "1003", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0mPassword: 
+Login incorrect
+
+login: Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_new@127.0.0.1's password: 
+ssh: hw1_op_new@127.0.0.1: Permission denied (password).
+Password: 
+Login incorrect
+
+login: Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_new@127.0.0.1's password: 
+ssh: hw1_op_new@127.0.0.1: Permission denied (password).
+Password: 
+Login incorrect
+
+login: Password: 
+Login incorrect
+
+login: Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_new@127.0.0.1's password: 
+ssh: hw1_op_new@127.0.0.1: Permission denied (password).
+id -un; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004lhw1_op_old
+
+__HW1_RC__0
+]0;hw1_op_old@alt-hw-galustyan: /home/hw1_op_old[?2004h[32m[hw1_op_old@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004lsudo: Account expired or PAM config lacks an "account" section for sudo, contact your system administrator
+sudo: a password is required
+
+__HW1_RC__1
+]0;hw1_op_old@alt-hw-galustyan: /home/hw1_op_old[?2004h[32m[hw1_op_old@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475826264878136, "mono_ns": 1505590971712, "event": "WORK", "actor": "hw1_op_new", "uid": 1003, "loginuid": "1003", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_new; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475826389660639, "mono_ns": 1505715754234, "event": "DENY", "actor": "hw1_head_a", "action": "unlock", "target": "hw1_op_new", "reason": "outside current shift"}
+
+__HW1_RC__1
+]0;hw1_head_a@alt-hw-galustyan: /home/hw1_head_a[?2004h[32m[hw1_head_a@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_old; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475826516043347, "mono_ns": 1505842136863, "event": "DENY", "actor": "hw1_head_b", "action": "unlock", "target": "hw1_op_old", "reason": "outside current shift"}
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_new; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475826666408471, "mono_ns": 1505992502267, "event": "UNLOCK", "actor": "hw1_head_b", "target": "hw1_op_new", "shift": "B", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0mPassword: 
+Last login: Tue Nov 24 02:16:48 MSK 2026 from 127.0.0.1 on pts/6
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475826985043048, "mono_ns": 1506311136543, "event": "WORK", "actor": "hw1_op_new", "uid": 1003, "loginuid": "1003", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0mWarning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_new@127.0.0.1's password: 
+Last login: Tue Nov 24 02:17:06 2026
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475827558725033, "mono_ns": 1506884818458, "event": "WORK", "actor": "hw1_op_new", "uid": 1003, "loginuid": "1003", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0mPassword: 
+Login incorrect
+
+login: Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_move@127.0.0.1's password: 
+ssh: hw1_op_move@127.0.0.1: Permission denied (password).
+Password: 
+Login incorrect
+
+login: Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_move@127.0.0.1's password: 
+ssh: hw1_op_move@127.0.0.1: Permission denied (password).
+Password: 
+Login incorrectPassword: 
+]0;hw1_op_move@alt-hw-galustyan: /home/hw1_op_move[?2004h[32m[hw1_op_move@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1795475870486175592, "mono_ns": 1549812269408, "event": "WORK", "actor": "hw1_op_move", "uid": 1004, "loginuid": "1004", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_move@alt-hw-galustyan: /home/hw1_op_move[?2004h[32m[hw1_op_move@alt-hw-galustyan ~]$ [0m

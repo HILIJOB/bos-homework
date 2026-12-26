@@ -1,0 +1,24 @@
+[
+  {
+    "case": "live lock",
+    "count": 5,
+    "returncode": 0,
+    "output": "\u001b[0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_new; rc=$?; printf \"\\n__HW1_RC__%s\\n\" \"$rc\"\r\n\u001b[?2004l\r{\"time_ns\": 1798291781984386006, \"mono_ns\": 424655683642, \"event\": \"UNLOCK\", \"actor\": \"hw1_head_b\", \"target\": \"hw1_op_new\", \"shift\": \"B\", \"policy\": \"A\"}\r\n\r\n",
+    "time_ns": 1798291781998056880
+  },
+  {
+    "case": "expired automatic lock",
+    "count": 5,
+    "before": "hw1_op_new:\nWhen                Type  Source                                           Valid\n2026-12-26 16:29:42 TTY   /dev/pts/2                                           V\n2026-12-26 16:29:44 RHOST 127.0.0.1                                            V\n2026-12-26 16:29:47 TTY   /dev/pts/3                                           V\n2026-12-26 16:29:49 RHOST 127.0.0.1                                            V\n2026-12-26 16:29:52 TTY   /dev/pts/3                                           V\n",
+    "after": "hw1_op_new:\nWhen                Type  Source                                           Valid\n2026-12-26 16:29:42 TTY   /dev/pts/2                                           V\n2026-12-26 16:29:44 RHOST 127.0.0.1                                            V\n2026-12-26 16:29:47 TTY   /dev/pts/3                                           V\n2026-12-26 16:29:49 RHOST 127.0.0.1                                            V\n2026-12-26 16:29:52 TTY   /dev/pts/3                                           V\n",
+    "returncode": 0,
+    "output": "\u001b[0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_new; rc=$?; printf \"\\n__HW1_RC__%s\\n\" \"$rc\"\r\n\u001b[?2004l\r{\"time_ns\": 1798291826302101969, \"mono_ns\": 468973399134, \"event\": \"UNLOCK\", \"actor\": \"hw1_head_b\", \"target\": \"hw1_op_new\", \"shift\": \"B\", \"policy\": \"A\"}\r\n\r\n",
+    "elapsed_seconds": 31.644103115999997,
+    "time_ns": 1798291826313211532
+  },
+  {
+    "case": "normal login after timeout",
+    "returncode": 0,
+    "time_ns": 1798291826624235767
+  }
+]

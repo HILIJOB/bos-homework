@@ -1,0 +1,50 @@
+{
+  "scope": "seven explicitly selected old profile clues; two separate series",
+  "original": {
+    "files_and_loaded_properties": {
+      "detected": 7,
+      "total": 7,
+      "percent": 100
+    },
+    "independent_functional": {
+      "detected": 6,
+      "total": 7,
+      "percent": 85.71,
+      "unknown": [
+        "ProtectSystem exact mechanism"
+      ]
+    },
+    "independent_current_service_journal": {
+      "detected": 2,
+      "total": 7,
+      "percent": 28.57,
+      "confirmed": [
+        "UID",
+        "NoNewPrivs"
+      ],
+      "proxy": [
+        "etc_write"
+      ]
+    },
+    "combined": {
+      "detected": 7,
+      "total": 7,
+      "percent": 100
+    }
+  },
+  "supplementary_after_reboot": {
+    "A_detected": 7,
+    "B_old_signals": 0,
+    "total": 7,
+    "functional_coverage_percent": 100,
+    "false_positive_rate_on_B_percent": 0,
+    "mount_etc_A": "rw",
+    "mount_etc_B": "ro",
+    "repair_seconds": 2.063159591,
+    "evidence": [
+      "supplementary/final-postboot/dz2-A-measurement.json",
+      "supplementary/final-postboot/dz2-B-measurement.json",
+      "supplementary/final-postboot/dz2-serial-excerpt.txt"
+    ]
+  }
+}

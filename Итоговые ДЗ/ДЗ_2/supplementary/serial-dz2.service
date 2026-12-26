@@ -1,0 +1,9 @@
+[Unit]
+Description=DZ2 isolated post-boot verification
+After=hw2-control.service
+Wants=hw2-control.service
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /root/hw2/review/serial-dz2.sh
+[Install]
+WantedBy=multi-user.target

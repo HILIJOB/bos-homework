@@ -1,0 +1,25 @@
+PASS both leaders logged before transfer {"head_a_pid": 1728, "head_b_pid": 1771}
+PASS old shift working before incident {}
+PASS transfer operator temporary lock {"failed_records": 3}
+PASS old leader denied after live transfer {"reason": "\u001b[0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_move; rc=$?; printf \"\\n__HW1_RC__%s\\n\" \"$rc\"\r\n\u001b[?2004l\r{\"time_ns\": 1798293722327325345, \"mono_ns\": 79786713335, \"event\": \"DENY\", \"actor\": \"hw1_head_a\", \"action\": \"unlock\", \"target\": \"hw1_op_move\", \"reason\": \"outside current shift\"}\r\n\r\n"}
+PASS new leader denied before shift activation {}
+PASS new leader unlocks without reconnect {"failed_records": 0}
+PASS own-shift administrative disable cannot be cleared {}
+PASS leader cannot unlock self {}
+PASS leader cannot change operator password {}
+PASS leader cannot acquire unrestricted root shell {}
+PASS replacement active SSH session before temporary lock {}
+PASS replacement blocked by failures from both channels {"failed_records": 3}
+PASS valid password rejected during lock: console {}
+PASS valid password rejected during lock: ssh {}
+PASS revoked old session terminated {}
+PASS temporary lock handling for already open session {"policy": "B"}
+PASS inactive shift leader denied recovery {}
+PASS leader cannot restore departing operator {}
+PASS current leader restores replacement {}
+PASS first normal operation of new shift {"recovery_seconds": 6.658, "actor": "hw1_op_new", "channel": "console"}
+PASS new shift operation through SSH {}
+PASS attribution: operator, loginuid and unlocking leader {}
+PASS background work remained available {"heartbeat_count": 7, "max_gap_seconds": 1.001, "service_uid": 984}
+PASS manual-only lock left for reboot persistence test {"failed_records": 3}
+ALL CHECKS PASSED: B

@@ -1,0 +1,4 @@
+2026-11-24T14:34:30.5805435+03:00
+OBSERVED HOMEWORK VM FULLY POWERED OFF
+Total running VMs: 1
+C:\Users\ZOZ\Documents\Virtual Machines\ALT2\ALT2.vmx

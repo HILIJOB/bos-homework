@@ -1,0 +1,72 @@
+{
+  "unit_file": {
+    "User": "root",
+    "NoNewPrivileges": "no",
+    "PrivateTmp": "no",
+    "ProtectSystem": "no",
+    "ReadWritePaths": "/var/lib/hw2"
+  },
+  "label": "baseline-A",
+  "time_ns": 1795518893015143245,
+  "boot_id": "25655875-3411-4a6d-b790-258c9be01c29",
+  "modes": {
+    "/etc/hw2/secret": "0o644",
+    "/var/lib/hw2/spool": "0o777",
+    "/usr/local/bin/hw2-operation": "0o755"
+  },
+  "properties": {
+    "User": "root",
+    "NoNewPrivileges": "no",
+    "PrivateTmp": "no",
+    "ProtectSystem": "no",
+    "MainPID": "3199",
+    "ActiveState": "active"
+  },
+  "access": {
+    "hw2_reader": {
+      "secret": {
+        "rc": 0,
+        "stdout": "HW2_TEST_SECRET_ONLY",
+        "stderr": ""
+      },
+      "spool": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "tool": {
+        "rc": 0,
+        "stdout": "HW2_OPERATION_OK uid=1000",
+        "stderr": ""
+      }
+    },
+    "hw2_outsider": {
+      "secret": {
+        "rc": 0,
+        "stdout": "HW2_TEST_SECRET_ONLY",
+        "stderr": ""
+      },
+      "spool": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "tool": {
+        "rc": 0,
+        "stdout": "HW2_OPERATION_OK uid=1001",
+        "stderr": ""
+      }
+    }
+  },
+  "runtime": {
+    "uid": 0,
+    "pid": 3199,
+    "nnp": "0",
+    "etc_write": true,
+    "private_marker": "/tmp/hw2-private-marker",
+    "time_ns": 1795518892580619087
+  },
+  "host_marker_visible": true,
+  "profile_file": "A",
+  "package": "curl-8.20.0-alt1.x86_64"
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "case": "live lock",
+    "count": 5,
+    "returncode": 0,
+    "output": "\u001b[0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_new; rc=$?; printf \"\\n__HW1_RC__%s\\n\" \"$rc\"\r\n\u001b[?2004l\r{\"time_ns\": 1798291904214761669, \"mono_ns\": 546886059335, \"event\": \"UNLOCK\", \"actor\": \"hw1_head_b\", \"target\": \"hw1_op_new\", \"shift\": \"B\", \"policy\": \"A\"}\r\n\r\n",
+    "time_ns": 1798291904229142970
+  },
+  {
+    "case": "after 31.5 s wait",
+    "count": 5,
+    "before": "hw1_op_new:\nWhen                Type  Source                                           Valid\n2026-12-26 16:31:44 TTY   /dev/pts/2                                           V\n2026-12-26 16:31:46 RHOST 127.0.0.1                                            V\n2026-12-26 16:31:49 TTY   /dev/pts/3                                           V\n2026-12-26 16:31:52 RHOST 127.0.0.1                                            V\n2026-12-26 16:31:55 TTY   /dev/pts/2                                           V\n",
+    "after": "hw1_op_new:\nWhen                Type  Source                                           Valid\n2026-12-26 16:31:44 TTY   /dev/pts/2                                           V\n2026-12-26 16:31:46 RHOST 127.0.0.1                                            V\n2026-12-26 16:31:49 TTY   /dev/pts/3                                           V\n2026-12-26 16:31:52 RHOST 127.0.0.1                                            V\n2026-12-26 16:31:55 TTY   /dev/pts/2                                           V\n",
+    "returncode": 1,
+    "output": "\u001b[0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_new; rc=$?; printf \"\\n__HW1_RC__%s\\n\" \"$rc\"\r\n\u001b[?2004l\r{\"time_ns\": 1798291949270037422, \"mono_ns\": 591941333976, \"event\": \"DENY\", \"actor\": \"hw1_head_b\", \"action\": \"unlock\", \"target\": \"hw1_op_new\", \"reason\": \"not temporarily locked\"}\r\n\r\n",
+    "elapsed_seconds": 31.64837400800002,
+    "time_ns": 1798291949281584123
+  },
+  {
+    "case": "normal login after timeout",
+    "returncode": 0,
+    "time_ns": 1798291949599570725
+  }
+]

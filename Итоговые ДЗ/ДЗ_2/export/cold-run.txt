@@ -1,0 +1,3 @@
+{"event": "MEASURE", "time_ns": 1795520108929478036, "mono_ns": 25507208118, "boot_id": "2cebb565-a34c-486b-a05f-9808103186ba", "label": "after-cold-start", "profile": "B"}
+PASS consistent protected profile, real access and service isolation
+{"event": "COLD_START_CHECKS_PASSED", "time_ns": 1795520108933452115, "mono_ns": 25511181877, "boot_id": "2cebb565-a34c-486b-a05f-9808103186ba"}

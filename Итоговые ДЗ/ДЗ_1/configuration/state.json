@@ -1,0 +1,17 @@
+{
+  "policy": "B",
+  "deny": 3,
+  "current_shift": "B",
+  "heads": {
+    "hw1_head_a": "A",
+    "hw1_head_b": "B"
+  },
+  "operators": {
+    "hw1_op_old": "A",
+    "hw1_op_new": "B",
+    "hw1_op_move": "B"
+  },
+  "disabled": [
+    "hw1_op_old"
+  ]
+}

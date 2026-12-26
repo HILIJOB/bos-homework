@@ -1,0 +1,7 @@
+Nov 24 14:14:53 alt-hw-galustyan hw2-transition[3222]: {"event": "MEASURE", "time_ns": 1795518893026014134, "mono_ns": 3537610423354, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "baseline-A", "profile": "A"}
+Nov 24 14:14:55 alt-hw-galustyan hw2-transition[3297]: {"event": "MEASURE", "time_ns": 1795518895033836874, "mono_ns": 3539618245574, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "baseline-B", "profile": "B"}
+Nov 24 14:14:55 alt-hw-galustyan hw2-transition[3300]: {"event": "BASELINES_SAVED", "time_ns": 1795518895063048659, "mono_ns": 3539647457409, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29"}
+Nov 24 14:19:07 alt-hw-galustyan hw2-transition[3474]: {"event": "PARTIAL_ROLLBACK", "time_ns": 1795519147598325192, "mono_ns": 3792182734402, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "restored": "file policies A", "retained": "control-B and previous journals"}
+Nov 24 14:19:07 alt-hw-galustyan hw2-transition[3497]: {"event": "MEASURE", "time_ns": 1795519147811862985, "mono_ns": 3792396271755, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "rollback-before-reboot", "profile": "A"}
+-- Boot 2b8101cafdbc4f77839151d1d4bf38f4 --
+Nov 24 14:21:22 alt-hw-galustyan hw2-transition[1638]: {"event": "MEASURE", "time_ns": 1795519282430373235, "mono_ns": 53014588039, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "label": "rollback-after-reboot", "profile": "A"}

@@ -1,0 +1,6 @@
+#%PAM-1.0
+auth required pam_faillock.so preauth silent conf=/etc/security/hw1-faillock.conf
+auth [success=1 default=bad] pam_tcb.so shadow fork try_first_pass
+auth [default=die] pam_faillock.so authfail conf=/etc/security/hw1-faillock.conf
+auth sufficient pam_faillock.so authsucc conf=/etc/security/hw1-faillock.conf
+auth required pam_deny.so

@@ -1,0 +1,12 @@
+PASS policy B and shift persisted {}
+PASS manual temporary lock persisted across reboot {"failed_records": 3}
+PASS administrative refusal after reboot console {}
+PASS temporary refusal after reboot console {}
+PASS normal replacement work after reboot console {}
+PASS administrative refusal after reboot ssh {}
+PASS temporary refusal after reboot ssh {}
+PASS normal replacement work after reboot ssh {}
+PASS delegated recovery after reboot {}
+PASS cannot administratively enable after reboot {}
+PASS services auto started {}
+ALL REBOOT CHECKS PASSED

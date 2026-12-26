@@ -1,0 +1,10 @@
+[Unit]
+Description=Homework shared resource background operation
+[Service]
+User=hw1_svc
+Group=hw1-resource
+ExecStart=/usr/local/libexec/hw1-background
+NoNewPrivileges=yes
+Restart=always
+[Install]
+WantedBy=multi-user.target

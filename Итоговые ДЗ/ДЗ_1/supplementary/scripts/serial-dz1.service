@@ -1,0 +1,9 @@
+[Unit]
+Description=DZ1 isolated post-boot verification
+After=hw1-background.service hw1-sshd.service
+Wants=hw1-background.service hw1-sshd.service
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /root/hw1/review/serial-dz1.sh
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,2 @@
+Nov 24 14:14:53 alt-hw-galustyan hw2-transition[3222]: {"event": "MEASURE", "time_ns": 1795518893026014134, "mono_ns": 3537610423354, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "baseline-A", "profile": "A"}
+Nov 24 14:14:55 alt-hw-galustyan hw2-transition[3297]: {"event": "MEASURE", "time_ns": 1795518895033836874, "mono_ns": 3539618245574, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "baseline-B", "profile": "B"}

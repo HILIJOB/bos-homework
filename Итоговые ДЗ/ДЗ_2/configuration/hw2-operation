@@ -1,0 +1,2 @@
+#!/bin/sh
+printf "HW2_OPERATION_OK uid=%s\n" "$(id -u)"

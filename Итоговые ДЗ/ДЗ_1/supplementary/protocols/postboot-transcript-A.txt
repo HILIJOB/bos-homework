@@ -1,0 +1,30 @@
+Password: 
+Your account has expired; please contact your system administrator.
+Login incorrect
+
+login: Password: 
+Last login: Sat Dec 26 16:20:40 MSK 2026 from 127.0.0.1 on pts/10
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1798291382038094739, "mono_ns": 24709391624, "event": "WORK", "actor": "hw1_op_new", "uid": 1003, "loginuid": "1003", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0mWarning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_old@127.0.0.1's password: 
+Your account has expired; please contact your system administrator.Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+hw1_op_new@127.0.0.1's password: 
+Last login: Sat Dec 26 16:23:01 2026
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control work; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1798291383204569078, "mono_ns": 25875866469, "event": "WORK", "actor": "hw1_op_new", "uid": 1003, "loginuid": "1003", "policy": "A"}
+
+__HW1_RC__0
+]0;hw1_op_new@alt-hw-galustyan: /home/hw1_op_new[?2004h[32m[hw1_op_new@alt-hw-galustyan ~]$ [0mWarning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+Last login: Sat Dec 26 16:20:07 2026 from 127.0.0.1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_old; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1798291383991420820, "mono_ns": 26662717715, "event": "DENY", "actor": "hw1_head_b", "action": "unlock", "target": "hw1_op_old", "reason": "outside current shift"}
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_new; rc=$?; printf "\n__HW1_RC__%s\n" "$rc"
+[?2004l{"time_ns": 1798291384347406066, "mono_ns": 27018703111, "event": "DENY", "actor": "hw1_head_b", "action": "unlock", "target": "hw1_op_new", "reason": "not temporarily locked"}
+
+__HW1_RC__1
+]0;hw1_head_b@alt-hw-galustyan: /home/hw1_head_b[?2004h[32m[hw1_head_b@alt-hw-galustyan ~]$ [0m

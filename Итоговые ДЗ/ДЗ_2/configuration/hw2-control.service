@@ -1,0 +1,8 @@
+[Unit]
+Description=Homework rollback profile control
+After=local-fs.target
+[Service]
+ExecStart=/usr/local/libexec/hw2-service
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target

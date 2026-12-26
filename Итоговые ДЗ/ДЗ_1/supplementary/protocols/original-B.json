@@ -1,0 +1,166 @@
+{
+  "policy": "B",
+  "recovery_seconds": 7.238096055,
+  "refusal_wall_ns": 1795476084493853622,
+  "first_work_wall_ns": 1795476091731950309,
+  "checks": [
+    {
+      "name": "both leaders logged before transfer",
+      "ok": true,
+      "time_ns": 1795476066167187782,
+      "mono_ns": 138901999569,
+      "head_a_pid": 2019,
+      "head_b_pid": 2063
+    },
+    {
+      "name": "old shift working before incident",
+      "ok": true,
+      "time_ns": 1795476066471892756,
+      "mono_ns": 139206703020
+    },
+    {
+      "name": "transfer operator temporary lock",
+      "ok": true,
+      "time_ns": 1795476074267594643,
+      "mono_ns": 147002405238,
+      "failed_records": 3
+    },
+    {
+      "name": "old leader denied after live transfer",
+      "ok": true,
+      "time_ns": 1795476074420719620,
+      "mono_ns": 147155529723,
+      "reason": "\u001b[0msudo -n /usr/local/libexec/hw1-control unlock hw1_op_move; rc=$?; printf \"\\n__HW1_RC__%s\\n\" \"$rc\"\r\n\u001b[?2004l\r{\"time_ns\": 1795476074410153656, \"mono_ns\": 147144964581, \"event\": \"DENY\", \"actor\": \"hw1_head_a\", \"action\": \"unlock\", \"target\": \"hw1_op_move\", \"reason\": \"outside current shift\"}\r\n\r\n"
+    },
+    {
+      "name": "new leader denied before shift activation",
+      "ok": true,
+      "time_ns": 1795476074540777827,
+      "mono_ns": 147275587800
+    },
+    {
+      "name": "new leader unlocks without reconnect",
+      "ok": true,
+      "time_ns": 1795476074670670629,
+      "mono_ns": 147405480883,
+      "failed_records": 0
+    },
+    {
+      "name": "own-shift administrative disable cannot be cleared",
+      "ok": true,
+      "time_ns": 1795476074802939710,
+      "mono_ns": 147537749703
+    },
+    {
+      "name": "leader cannot unlock self",
+      "ok": true,
+      "time_ns": 1795476074935940065,
+      "mono_ns": 147670750719
+    },
+    {
+      "name": "leader cannot change operator password",
+      "ok": true,
+      "time_ns": 1795476075018329430,
+      "mono_ns": 147753139393
+    },
+    {
+      "name": "leader cannot acquire unrestricted root shell",
+      "ok": true,
+      "time_ns": 1795476075109830025,
+      "mono_ns": 147844640158
+    },
+    {
+      "name": "replacement active SSH session before temporary lock",
+      "ok": true,
+      "time_ns": 1795476075911798748,
+      "mono_ns": 148646608821
+    },
+    {
+      "name": "replacement blocked by failures from both channels",
+      "ok": true,
+      "time_ns": 1795476084493765285,
+      "mono_ns": 157228575739,
+      "failed_records": 3
+    },
+    {
+      "name": "valid password rejected during lock: console",
+      "ok": true,
+      "time_ns": 1795476087075468912,
+      "mono_ns": 159810279847
+    },
+    {
+      "name": "valid password rejected during lock: ssh",
+      "ok": true,
+      "time_ns": 1795476090360137176,
+      "mono_ns": 163094947310
+    },
+    {
+      "name": "revoked old session terminated",
+      "ok": true,
+      "time_ns": 1795476090890890096,
+      "mono_ns": 163625700650
+    },
+    {
+      "name": "temporary lock handling for already open session",
+      "ok": true,
+      "time_ns": 1795476091023784127,
+      "mono_ns": 163758594241,
+      "policy": "B"
+    },
+    {
+      "name": "inactive shift leader denied recovery",
+      "ok": true,
+      "time_ns": 1795476091146641022,
+      "mono_ns": 163881451045
+    },
+    {
+      "name": "leader cannot restore departing operator",
+      "ok": true,
+      "time_ns": 1795476091271385798,
+      "mono_ns": 164006196082
+    },
+    {
+      "name": "current leader restores replacement",
+      "ok": true,
+      "time_ns": 1795476091418166218,
+      "mono_ns": 164152976211
+    },
+    {
+      "name": "first normal operation of new shift",
+      "ok": true,
+      "time_ns": 1795476091731970778,
+      "mono_ns": 164466780320,
+      "recovery_seconds": 7.238,
+      "actor": "hw1_op_new",
+      "channel": "console"
+    },
+    {
+      "name": "new shift operation through SSH",
+      "ok": true,
+      "time_ns": 1795476092287230080,
+      "mono_ns": 165022040114
+    },
+    {
+      "name": "attribution: operator, loginuid and unlocking leader",
+      "ok": true,
+      "time_ns": 1795476092288073015,
+      "mono_ns": 165022882707
+    },
+    {
+      "name": "background work remained available",
+      "ok": true,
+      "time_ns": 1795476092305250173,
+      "mono_ns": 165040060347,
+      "heartbeat_count": 8,
+      "max_gap_seconds": 1.001,
+      "service_uid": 984
+    },
+    {
+      "name": "manual-only lock left for reboot persistence test",
+      "ok": true,
+      "time_ns": 1795476098670717895,
+      "mono_ns": 171405528379,
+      "failed_records": 3
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "unit_file": {
+    "User": "hw2svc",
+    "NoNewPrivileges": "yes",
+    "PrivateTmp": "yes",
+    "ProtectSystem": "strict",
+    "ReadWritePaths": "/var/lib/hw2"
+  },
+  "label": "restored-B",
+  "time_ns": 1795519457125210738,
+  "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4",
+  "modes": {
+    "/etc/hw2/secret": "0o640",
+    "/var/lib/hw2/spool": "0o770",
+    "/usr/local/bin/hw2-operation": "0o750"
+  },
+  "properties": {
+    "User": "hw2svc",
+    "NoNewPrivileges": "yes",
+    "PrivateTmp": "yes",
+    "ProtectSystem": "strict",
+    "MainPID": "1756",
+    "ActiveState": "active"
+  },
+  "access": {
+    "hw2_reader": {
+      "secret": {
+        "rc": 0,
+        "stdout": "HW2_TEST_SECRET_ONLY",
+        "stderr": ""
+      },
+      "spool": {
+        "rc": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "tool": {
+        "rc": 0,
+        "stdout": "HW2_OPERATION_OK uid=1000",
+        "stderr": ""
+      }
+    },
+    "hw2_outsider": {
+      "secret": {
+        "rc": 1,
+        "stdout": "",
+        "stderr": "cat: /etc/hw2/secret: \u041e\u0442\u043a\u0430\u0437\u0430\u043d\u043e \u0432 \u0434\u043e\u0441\u0442\u0443\u043f\u0435"
+      },
+      "spool": {
+        "rc": 1,
+        "stdout": "",
+        "stderr": "touch: \u043d\u0435\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e \u0432\u044b\u043f\u043e\u043b\u043d\u0438\u0442\u044c touch \u0434\u043b\u044f '/var/lib/hw2/spool/probe-hw2_outsider': \u041e\u0442\u043a\u0430\u0437\u0430\u043d\u043e \u0432 \u0434\u043e\u0441\u0442\u0443\u043f\u0435"
+      },
+      "tool": {
+        "rc": 1,
+        "stdout": "",
+        "stderr": "runuser: \u043d\u0435\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e \u0432\u044b\u043f\u043e\u043b\u043d\u0438\u0442\u044c /usr/local/bin/hw2-operation: \u041e\u0442\u043a\u0430\u0437\u0430\u043d\u043e \u0432 \u0434\u043e\u0441\u0442\u0443\u043f\u0435"
+      }
+    }
+  },
+  "runtime": {
+    "uid": 1002,
+    "pid": 1756,
+    "nnp": "1",
+    "etc_write": false,
+    "private_marker": "/tmp/hw2-private-marker",
+    "time_ns": 1795519456691245178
+  },
+  "host_marker_visible": false,
+  "profile_file": "B",
+  "package": "curl-8.20.0-alt1.x86_64"
+}

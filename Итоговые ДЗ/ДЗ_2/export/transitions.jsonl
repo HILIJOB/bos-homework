@@ -1,0 +1,19 @@
+{"event": "MEASURE", "time_ns": 1795518893026014134, "mono_ns": 3537610423354, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "baseline-A", "profile": "A"}
+{"event": "MEASURE", "time_ns": 1795518895033836874, "mono_ns": 3539618245574, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "baseline-B", "profile": "B"}
+{"event": "BASELINES_SAVED", "time_ns": 1795518895063048659, "mono_ns": 3539647457409, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29"}
+{"event": "PARTIAL_ROLLBACK", "time_ns": 1795519147598325192, "mono_ns": 3792182734402, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "restored": "file policies A", "retained": "control-B and previous journals"}
+{"event": "MEASURE", "time_ns": 1795519147811862985, "mono_ns": 3792396271755, "boot_id": "25655875-3411-4a6d-b790-258c9be01c29", "label": "rollback-before-reboot", "profile": "A"}
+{"event": "MEASURE", "time_ns": 1795519282430373235, "mono_ns": 53014588039, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "label": "rollback-after-reboot", "profile": "A"}
+{"event": "OLD_PROFILE_DETECTED", "time_ns": 1795519282451493911, "mono_ns": 53035708495, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "detected": 7, "total": 7}
+{"event": "REPAIR_BEGIN", "time_ns": 1795519455115648345, "mono_ns": 225699862218, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4"}
+{"event": "MEASURE", "time_ns": 1795519457136872494, "mono_ns": 227721087028, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "label": "restored-B", "profile": "B"}
+{"event": "REPAIR_COMPLETE", "time_ns": 1795519457140956868, "mono_ns": 227725170680, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "seconds": 2.025304014}
+{"event": "UPDATE_BEGIN", "time_ns": 1795519474626756942, "mono_ns": 245210972698, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "package": "curl-8.20.0-alt1.x86_64"}
+{"event": "UPDATE_BEGIN", "time_ns": 1795519803332313295, "mono_ns": 573916528280, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "package": "curl-8.20.0-alt1.x86_64"}
+{"event": "PACKAGE_UPDATED", "time_ns": 1795519810495561319, "mono_ns": 581079776153, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "before": "curl-8.20.0-alt1.x86_64", "after": "curl-8.23.0-alt1.x86_64"}
+{"event": "DAEMON_RELOADED", "time_ns": 1795519810914626430, "mono_ns": 581498841094, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4"}
+{"event": "PROFILE_B_REAPPLIED", "time_ns": 1795519812684942535, "mono_ns": 583269157529, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4"}
+{"event": "MEASURE", "time_ns": 1795519812873021910, "mono_ns": 583457236413, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4", "label": "after-update", "profile": "B"}
+{"event": "UPDATE_CHECKS_PASSED", "time_ns": 1795519812875689036, "mono_ns": 583459903319, "boot_id": "2b8101ca-fdbc-4f77-8391-51d1d4bf38f4"}
+{"event": "MEASURE", "time_ns": 1795520108929478036, "mono_ns": 25507208118, "boot_id": "2cebb565-a34c-486b-a05f-9808103186ba", "label": "after-cold-start", "profile": "B"}
+{"event": "COLD_START_CHECKS_PASSED", "time_ns": 1795520108933452115, "mono_ns": 25511181877, "boot_id": "2cebb565-a34c-486b-a05f-9808103186ba"}

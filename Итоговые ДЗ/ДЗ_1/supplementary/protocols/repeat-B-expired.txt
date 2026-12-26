@@ -1,0 +1,8 @@
+Warning: Permanently added '[127.0.0.1]:2241' (ED25519) to the list of known hosts.
+You are required to change your password immediately (password expired).
+You are required to change your password immediately (password expired).
+Last login: Sat Dec 26 16:20:06 2026 from 127.0.0.1
+WARNING: Your password has expired.
+You must change your password now and login again!
+Changing password for hw1_head_a.
+Current password: 

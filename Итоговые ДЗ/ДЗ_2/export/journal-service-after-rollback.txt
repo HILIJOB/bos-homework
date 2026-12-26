@@ -1,0 +1,3 @@
+{"uid": 0, "pid": 795, "nnp": "0", "etc_write": true, "private_marker": "/tmp/hw2-private-marker", "time_ns": 1795519372665836621}
+{"uid": 0, "pid": 795, "nnp": "0", "etc_write": true, "private_marker": "/tmp/hw2-private-marker", "time_ns": 1795519373668057986}
+{"uid": 0, "pid": 795, "nnp": "0", "etc_write": true, "private_marker": "/tmp/hw2-private-marker", "time_ns": 1795519374671329817}

@@ -1,0 +1,10 @@
+PASS /etc/hw2/secret mode + reader allow + outsider deny
+PASS /var/lib/hw2/spool mode + reader allow + outsider deny
+PASS /usr/local/bin/hw2-operation mode + reader allow + outsider deny
+PASS service active and runtime belongs to current PID
+PASS User=hw2svc, real service UID
+PASS NoNewPrivileges=yes, process NoNewPrivs=1
+PASS PrivateTmp=yes, service marker absent from host /tmp
+PASS ProtectSystem=strict, service cannot write /etc
+PASS actual unit file equals archived protected profile
+MINIMAL POST-ROLLBACK CHECKS PASSED

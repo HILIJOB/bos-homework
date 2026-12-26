@@ -1,0 +1,53 @@
+{
+  "boot_id": "d88a4590-2895-45e1-8c3e-0a91d4089b24",
+  "checks": [
+    {
+      "name": "policy A and shift B persisted",
+      "ok": true,
+      "time_ns": 1798291381253238522,
+      "mono_ns": 23924535509
+    },
+    {
+      "name": "services auto started",
+      "ok": true,
+      "time_ns": 1798291381261264399,
+      "mono_ns": 23932561459
+    },
+    {
+      "name": "administrative refusal after reboot console",
+      "ok": true,
+      "time_ns": 1798291381543375130,
+      "mono_ns": 24214672475
+    },
+    {
+      "name": "normal replacement work after reboot console",
+      "ok": true,
+      "time_ns": 1798291382048015025,
+      "mono_ns": 24719311157
+    },
+    {
+      "name": "administrative refusal after reboot ssh",
+      "ok": true,
+      "time_ns": 1798291382440324300,
+      "mono_ns": 25111621414
+    },
+    {
+      "name": "normal replacement work after reboot ssh",
+      "ok": true,
+      "time_ns": 1798291383214379781,
+      "mono_ns": 25885676225
+    },
+    {
+      "name": "cannot administratively enable after reboot",
+      "ok": true,
+      "time_ns": 1798291384002273803,
+      "mono_ns": 26673570107
+    },
+    {
+      "name": "cannot reset operator without failures",
+      "ok": true,
+      "time_ns": 1798291384357315478,
+      "mono_ns": 27028611721
+    }
+  ]
+}

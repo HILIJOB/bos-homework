@@ -1,0 +1,16 @@
+SAVED FINAL B POSTBOOT TEST - alt-hw-galustyan
+Before boot ID: b1d91c65-e93b-4ae0-aafe-14de5b20a082
+After boot ID:  e3cf2ac1-412d-4c7b-9ef3-85b4e5557688
+SHA256 corrected hw1-control: 01d0549f813ab0c8f9c2b64de59f9065cebea3017529d2010f3a2869f3a9a271
+PASS policy B and shift persisted {}
+PASS manual temporary lock persisted across reboot {"failed_records": 3}
+PASS administrative refusal after reboot console {}
+PASS temporary refusal after reboot console {}
+PASS normal replacement work after reboot console {}
+PASS administrative refusal after reboot ssh {}
+PASS temporary refusal after reboot ssh {}
+PASS normal replacement work after reboot ssh {}
+PASS delegated recovery after reboot {}
+PASS cannot administratively enable after reboot {}
+PASS services auto started {}
+ALL REBOOT CHECKS PASSED

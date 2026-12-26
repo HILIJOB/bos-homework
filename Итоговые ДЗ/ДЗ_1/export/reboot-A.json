@@ -1,0 +1,14 @@
+{
+  "policy": "A",
+  "current_shift": "B",
+  "disabled": [
+    "hw1_op_old"
+  ],
+  "boot_id": "c8f2a7a2-9832-49a7-9b9f-3b2f6fb59860",
+  "services": [
+    "active",
+    "active"
+  ],
+  "old_expiry": "Last password change\t\t\t\t\t: Nov 23, 2026\nPassword expires\t\t\t\t\t: Feb 21, 2027\nPassword inactive\t\t\t\t\t: never\nAccount expires\t\t\t\t\t\t: Jan 01, 1970\nMinimum number of days between password change\t\t: 1\nMaximum number of days between password change\t\t: 90\nNumber of days of warning before password expires\t: 7\n",
+  "config": "dir = /var/lib/hw1/faillock\ndeny = 5\nfail_interval = 300\nunlock_time = 30\naudit\n"
+}

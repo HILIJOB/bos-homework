@@ -1,0 +1,3 @@
+Defaults:hw1_head_a,hw1_head_b,hw1_op_old,hw1_op_new,hw1_op_move timestamp_timeout=0
+%hw1-heads ALL=(root) NOPASSWD: /usr/local/libexec/hw1-control unlock *
+%hw1-operators ALL=(root) NOPASSWD: /usr/local/libexec/hw1-control work
